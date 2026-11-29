@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KiranaVoice: your shop, your voice</title>
+<meta name="description" content="Voice-first udhaar and stock tracking for neighbourhood kirana stores.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav id="nav"><a class="brand" href="#top">kirana<i>voice</i>.</a>
+<div class="links" id="links"><a href="#story">The story</a><a href="#voice">Voice</a><a href="#features">Features</a><a href="#start">Get started</a></div>
+<div class="nr"><button class="pill" data-enter>Enter your store ↗</button><button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button></div></nav>
+
+<header class="hero" id="top">
+  <div class="hero-main">
+    <h1 class="d" id="ht"><span>YOUR SHOP.</span><span>YOUR</span><span>VOICE.</span></h1>
+    <div class="visual" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="orb"></div></div>
+  </div>
+  <div class="hero-bottom">
+    <p>Udhaar, stock and daily orders for the neighbourhood store. Say it once, and it’s written down.</p>
+    <a href="#story">Scroll to begin ↓</a>
+  </div>
+</header>
+<div class="marquee" aria-hidden="true"><div><span>✳</span>Made for your neighbourhood store<span>✳</span>Speak naturally<span>✳</span>Never miss an udhaar<span>✳</span>Stay ahead of stock<span>✳</span>Made for your neighbourhood store<span>✳</span>Speak naturally<span>✳</span>Never miss an udhaar<span>✳</span>Stay ahead of stock</div></div>
+
+<section class="story" id="story">
+  <div class="pin">
+    <h2 class="fill d" id="fill" data-text="A busy shopkeeper can’t remember *everything.">A busy shopkeeper can’t remember everything.</h2>
+    <small>One customer wants credit, another wants groceries, and the milk is almost gone. In the rush, small things get missed, and small things add up.</small>
+  </div>
+</section>
+
+<div class="marquee v rev" aria-hidden="true"><div><span>✳</span>Credit in seconds<span>✳</span>Stock at a glance<span>✳</span>English, Hindi, Tamil<span>✳</span>No more notebooks<span>✳</span>Credit in seconds<span>✳</span>Stock at a glance<span>✳</span>English, Hindi, Tamil<span>✳</span>No more notebooks</div></div>
+
+<section class="night" id="voice">
+  <h2 class="d">You talk.<br><em>Your store moves.</em></h2>
+  <div class="demo" id="demo">
+    <div class="mic-card">
+      <button class="mic" aria-label="Start voice input"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8"/></svg></button>
+      <div class="status" role="status">Tap the mic, or type a command</div>
+      <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="cmd">
+      <h3>Try it on a real store.</h3>
+      <p>Speak or type the way you’d tell an assistant. Names, amounts and items are picked out for you.</p>
+      <div class="row"><input aria-label="Command" placeholder="Suresh owes ₹185 for oil"><button class="go">Send</button></div>
+      <div class="chips"><button>Suresh udhaar 185 for oil</button><button>Meena paid 100</button><button>Add 12 milk packets to stock</button><button>Sold 4 sugar</button></div>
+      <div class="out" role="status"></div>
+      <button class="pill to-store" data-enter>Open the full store ↗</button>
+    </div>
+  </div>
+</section>
+
+<div class="marquee l" aria-hidden="true"><div><span>✳</span>Just say it<span>✳</span>Udhaar recorded<span>✳</span>Stock updated<span>✳</span>Works on your phone<span>✳</span>Just say it<span>✳</span>Udhaar recorded<span>✳</span>Stock updated<span>✳</span>Works on your phone</div></div>
+
+<section class="features" id="features">
+  <h2 class="d">Less to remember. More to run.</h2>
+  <div class="list">
+    <div class="f"><h3>Udhaar, sorted.</h3><p>Credit and repayments go onto each customer’s balance the moment you say them. No more crossed-out notebook pages.</p></div>
+    <div class="f"><h3>Stock, in sight.</h3><p>Every sale and delivery moves the count. Items running low are flagged before the shelf is empty.</p></div>
+    <div class="f"><h3>Your language, your way.</h3><p>Choose English, Hindi or Tamil for voice input, and mix in words like udhaar and baki as you normally would.</p></div>
+    <div class="f"><h3>One calm place.</h3><p>Balances, stock and today’s entries sit together on one screen that works on a phone at the counter.</p></div>
+  </div>
+</section>
+
+<div class="marquee rev" aria-hidden="true"><div><span>✳</span>Your shop<span>✳</span>Your voice<span>✳</span>Your neighbourhood<span>✳</span>Your pace<span>✳</span>Your shop<span>✳</span>Your voice<span>✳</span>Your neighbourhood<span>✳</span>Your pace</div></div>
+
+<section class="closing" id="start">
+  <h2 class="d">Your shop.<br>Your voice.</h2>
+  <div><p>Good business shouldn’t depend on remembering everything. Let your voice handle the small things while you look after your customers.</p><button class="pill" data-enter>Step into your store ↗</button></div>
+</section>
+<footer><span>KiranaVoice prototype, 2026</span><span>Demo data is saved only in this browser</span></footer>
+
+<!-- STORE -->
+<div id="store" role="dialog" aria-label="Your store" aria-hidden="true">
+  <div class="bar"><div class="brand">kirana<i>voice</i>.</div><div class="tools"><button class="ghost" id="reset">Reset demo</button><button class="ghost" id="close">Close ✕</button></div></div>
+  <h2 class="greet d">Namaste.<br>What happened at the counter?</h2>
+  <div class="grid">
+    <div class="vpanel" id="dash">
+      <button class="mic" aria-label="Start voice input"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4M8 22h8"/></svg></button>
+      <div class="status" role="status">Tap the mic, or type a command</div>
+      <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><select id="lang" aria-label="Voice language"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option><option value="ta-IN">தமிழ்</option></select>
+      <div class="row"><input aria-label="Command" placeholder="Ramesh paid 200"><button class="go">Send</button></div>
+      <div class="chips"><button>Ramesh udhaar 90 for rice</button><button>Received ₹150 from Suresh</button><button>Sold 3 milk</button><button>Add 10 butter to stock</button></div>
+      <div class="out" role="status"></div>
+    </div>
+    <div>
+      <div class="stats"><div class="stat"><small>Total udhaar</small><strong id="tot">₹0</strong></div><div class="stat"><small>Entries today</small><strong id="tx">0</strong></div><div class="stat alert"><small>Low stock</small><strong id="lowc">0</strong></div></div>
+      <div class="panel"><h4>Who owes you</h4><div id="ledger"></div></div>
+      <div class="panel"><h4>Stock on the shelf</h4><div id="stock"></div></div>
+    </div>
+  </div>
+</div>
+
+
+<script src="js/parser.js"></script>
+<script src="js/store.js"></script>
+<script src="js/voice.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
